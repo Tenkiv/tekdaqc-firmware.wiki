@@ -71,6 +71,33 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
      * **Description**: The floating point temperature step of the calibration table in Degrees Celsius.
       * **Type**: Float
       * **Required**: Yes
+* `WRITE_GAIN_CALIBRATION_VALUE`
+ * **Description**: Writes a gain calibration value to the calibration table at the correct location for the specified parameters. Note that the Tekdaqc must be in calibration mode in order for this command to succeed.
+ * **Parameters**:
+     * `VALUE`
+       * **Description**: The calibration value to write.
+        * **Type**: Integer (32 bit maximum, can be represented in any base up to 35)
+        * **Required**: Yes
+     * `BUFFER`
+       * **Description**: Flag indicating state of the ADC’s internal buffer this value is for.
+        * **Type**: Boolean (`ON` or `OFF`)
+        * **Required**: Yes
+     * `RATE`
+       * **Description**: The sample rate value is for. 
+        * **Type**: Decimal
+        * **Required**: Yes
+     * `GAIN`
+       * **Description**: The Programmable Gain Amplifier (PGA) gain setting this value is for.
+        * **Type**: Integer
+        * **Required**: Yes
+     * `SCALE`
+       * **Description**: The voltage scale this value is for. Valid entries are `ANALOG_SCALE_5V` and `ANAlOG_SCALE_400V`
+        * **Type**: String
+        * **Required**: Yes
+      * `TEMPERATURE`
+        * **Description**: The floating point temperature this value is for in Degrees Celsius.
+        * **Type**: Float
+        * **Required**: Yes
 * `WRITE_CALIBRATION_VALID`
  * **Description**: Instructs the Tekdaqc to mark the calibration table as valid. Note that the Tekdaqc must be in calibration mode in order for this command to succeed.
  * **Parameters**:
