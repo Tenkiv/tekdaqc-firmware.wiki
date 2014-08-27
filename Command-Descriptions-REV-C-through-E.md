@@ -216,6 +216,17 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
       * **Description**: List, range or `ALL` specifying the analog input to sample.
        * **Type**: Integer, comma separated integer list, integer range (i.e. `1-4`) or `ALL`
        * **Required**: Yes
+* `SET_ANALOG_INPUT_SCALE`
+ * **Description**: Sets the current operating voltage scale of the Tekdaqc. For accurate measurements to be taken, this must correspond to the correct jumper setting on the board. 
+ * **Parameters**:
+     * `SCALE`
+       * **Description**: The voltage scale this value is for. Valid entries are `ANALOG_SCALE_5V` and `ANAlOG_SCALE_400V`
+        * **Type**: String
+        * **Required**: Yes
+* `GET_ANALOG_INPUT_SCALE`
+ * **Description**: Retrieves the current operating voltage scale of the Tekdaqc. For accurate measurements to be taken, this must correspond to the correct jumper setting on the board. 
+ * **Parameters**:
+     * None
 
 ## Digital Input Commands
 
