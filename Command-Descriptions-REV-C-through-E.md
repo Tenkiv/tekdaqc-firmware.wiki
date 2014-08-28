@@ -129,6 +129,9 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
 * `DISCONNECT`
  * **Description**: Disconnects from the active connection and frees the board for a new connection.
  * **Parameters**: None.
+* `REBOOT`
+ * **Description**: Disconnects from the active connection and reboots the board.
+ * **Parameters**: None.
 * `UPGRADE`
  * **Description**: Initiates the board firmwares auto-upgrade process.
  * **Parameters**: None.
@@ -153,15 +156,18 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
       * **Description**: The value to set the clock to.
        * **Type**: Integer
        * **Required**: Yes
+* `CLEAR_USER_MAC`
+  * **Description**: Clears the Tekdaqc's user MAC address, reverting to the factory value.
+  * **Parameters**: None.
 * `SET_USER_MAC`
-  * **Description**: Sets the TekDAQC's user MAC address to the specified value.
+  * **Description**: Sets the Tekdaqc's user MAC address to the specified value.
   * **Parameters**:
      * `VALUE`
       * **Description**: The value to set the user MAC address to. Sent as a string representing a Base16 number.
        * **Type**: String
        * **Required**: Yes
 * `SET_STATIC_IP`
-  * **Description**: Sets the TekDAQC's static IP address to the specified value.
+  * **Description**: Sets the Tekdaqc's static IP address to the specified value.
   * **Parameters**:
      * `VALUE`
       * **Description**: The value to set the static IP address to. Sent as a string representing the IP address.
