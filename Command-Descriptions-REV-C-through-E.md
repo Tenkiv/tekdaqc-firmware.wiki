@@ -36,6 +36,24 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
        * **Type**: Integer
        * **Required**: No
        * **Default**: 1
+* `READ_SELF_GCAL`
+ * **Description**: Retrieves the current value of the self gain calibration register for the provided parameters.
+ * **Parameters**:
+    * `BUFFER`
+      * **Description**: Flag indicating the buffer setting to retrieve the calibration for.
+       * **Type**: Boolean (`TRUE` or `FALSE`)
+       * **Required**: No
+       * **Default**: `TRUE`
+    * `RATE`
+      * **Description**: The sample rate to retrieve the calibration for. This must match one of the rates which the board supports or the default will be used.
+       * **Type**: Decimal
+       * **Required**: No
+       * **Default**: 30,000
+    * `GAIN`
+      * **Description**: The Programmable Gain Amplifier (PGA) setting to retrieve the calibration for. This must match one of the gains which the board supports or the default will be used.
+       * **Type**: Integer
+       * **Required**: No
+       * **Default**: 1
 * `READ_SYSTEM_GCAL`
  * **Description**: Retrieves the current value of the gain calibration register of the ADS1256 ADC.
  * **Parameters**:
