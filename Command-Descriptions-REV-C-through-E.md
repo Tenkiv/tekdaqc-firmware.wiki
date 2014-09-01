@@ -21,21 +21,6 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
       * **Description**: Single input specifying the analog input to sample for the calibration. This input must have a >80% full scale range signal applied.
        * **Type**: Integer
        * **Required**: Yes
-    * `BUFFER`
-      * **Description**: Flag indicating if the calibration should be performed with the input buffer enabled.
-       * **Type**: Boolean (`TRUE` or `FALSE`)
-       * **Required**: No
-       * **Default**: `TRUE`
-    * `RATE`
-      * **Description**: The sample rate to perform the calibration for. This must match one of the rates which the board supports or the default will be used.
-       * **Type**: Decimal
-       * **Required**: No
-       * **Default**: 30,000
-    * `GAIN`
-      * **Description**: The Programmable Gain Amplifier (PGA) setting to perform the calibration for. This must match one of the gains which the board supports or the default will be used.
-       * **Type**: Integer
-       * **Required**: No
-       * **Default**: 1
 * `READ_SELF_GCAL`
  * **Description**: Retrieves the current value of the self gain calibration register for the provided parameters.
  * **Parameters**:
