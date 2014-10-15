@@ -23,7 +23,7 @@ Debug Message\n\r
 --------------------\n\r
 Analog Input\n\r
 \tName: %s\n\r
-\tPhysical Channel: %i\n\r
+\tPhysical Input: %i\n\r
 \tGain: %s\n\r
 \tRate: %s\n\r
 \tBuffer Status: %s\n\r
@@ -36,7 +36,7 @@ Analog Input\n\r
 --------------------\n\r
 Digital Input\n\r
 \tName: %s\n\r
-\tPhysical Channel: %i\n\r
+\tPhysical Input: %i\n\r
 \tTimestamp: %l\n\r
 \tLevel: %s\n\r
 --------------------\n\r
