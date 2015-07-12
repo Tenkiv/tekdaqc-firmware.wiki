@@ -13,13 +13,13 @@ The headers and data contain variable length data which should always be treated
 * Analog Input Data
 ```
 ?A%i\n\r
-%l, %i\0x1E\n\r
+%l,%i\0x1E\n\r
 ```
 
 * Digital Input Data
 ```
 ?D%i\n\r
-%l, %s\0x1E\n\r
+%l,%s\0x1E\n\r
 ```
 
 * Digital Output Data
