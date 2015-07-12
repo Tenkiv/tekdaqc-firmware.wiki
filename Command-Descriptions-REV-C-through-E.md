@@ -193,29 +193,21 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
      * `BUFFER`
        * **Description**: Flag indicating if the ADC’s internal buffer should be enabled when sampling this channel.
         * **Type**: Boolean (`ON` or `OFF`)
-        * **Required**: No
-        * **Default**: `ON`
+        * **Required**: Yes
      * `RATE`
        * **Description**: The sample rate which the board’s ADC should run at.This must match one of the rates which the board supports or the default will be used. 
         * **Type**: Decimal
-        * **Required**: No
-        * **Default**: 30,000
+        * **Required**: Yes
      * `GAIN`
        * **Description**: The Programmable Gain Amplifier (PGA) gain setting to use. This must match one of the gains which the board supports or the default will be used.
         * **Type**: Integer
-        * **Required**: No
-        * **Default**: 1
-     * `NAME`
-       * **Description**: A descriptive name to add to this analog input. This name will optionally be displayed when reading out data and always displayed when printing diagnostic information.
-        * **Type**: String
-        * **Required**: No
-        * **Default**: “None”
+        * **Required**: Yes
 * `REMOVE_ANALOG_INPUT`
  * **Description**: Removes an existing analog input from the TekDAQC.
  * **Parameters**:
     * `INPUT`
-      * **Description**: List, range or `ALL` specifying the analog input to sample.
-       * **Type**: Integer, comma separated integer list, integer range (i.e. `1-4`) or `ALL`
+      * **Description**: Integer specifying the analog input to remove.
+       * **Type**: Integer
        * **Required**: Yes
 * `CHECK_ANALOG_INPUT`
  * **NOTE** This command is currently not implemented.
@@ -262,17 +254,12 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
       * **Description**: The physical digital input of the board to use. 
        * **Type**: Integer
        * **Required**: Yes
-    * `NAME`
-      * **Description**: A descriptive name to add to this analog input. This name will optionally be displayed when reading out data and always displayed when printing diagnostic information.
-       * **Type**: String
-       * **Required**: No
-       * **Default**: “None”
 * `REMOVE_DIGITAL_INPUT`
  * **Description**: Removes an existing analog input from the TekDAQC.
  * **Parameters**:
     * `INPUT`
-      * **Description**: List, range or `ALL` specifying the analog input to sample.
-       * **Type**: Integer, comma separated integer list, integer range (i.e. `1-4`) or `ALL`
+      * **Description**: Integer specifying the digital input to remove.
+       * **Type**: Integer
        * **Required**: Yes
 
 ## Digital Output Commands
@@ -281,17 +268,6 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
  * **Description**: Lists the digital outputs which are presently added to this board.
  * **Parameters**:
    * None
-* `SET_DIGITAL_OUTPUT`
- * **Description**: Sets the current state of a digital output of the TekDAQC.
- * **Parameters**:
-    * `OUTPUT`
-      * **Description**: The physical digital output of the board to use. 
-       * **Type**: Integer
-       * **Required**: Yes
-    * `STATE`
-      * **Description**: The state to set the digital output to.
-       * **Type**: Boolean (`ON`/`OFF` or `TRUE`/`FALSE`)
-       * **Required**: Yes
 * `READ_DIGITAL_OUTPUT`
  * **Description**: Reads state of a digital output of the TekDAQC.
  * **Parameters**:
@@ -304,24 +280,12 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
        * **Type**: Integer
        * **Required**: No
        * **Default**: 0
-* `ADD_DIGITAL_OUTPUT`
+* `SET_DIGITAL_OUTPUT`
  * **Description**: Adds a new digital output to the TekDAQC.
  * **Parameters**:
     * `OUTPUT`
-      * **Description**: The physical digital output of the board to use. 
-       * **Type**: Integer
-       * **Required**: Yes
-    * `NAME`
-      * **Description**: A descriptive name to add to this analog input. This name will optionally be displayed when reading out data and always displayed when printing diagnostic information.
+      * **Description**: The hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off). 
        * **Type**: String
-       * **Required**: No
-       * **Default**: “None”
-* `REMOVE_DIGITAL_OUTPUT`
- * **Description**: Removes an existing digital output from the TekDAQC.
- * **Parameters**:
-    * `OUTPUT`
-      * **Description**: List, range or `ALL` specifying the analog input to sample.
-       * **Type**: Integer, comma separated integer list, integer range (i.e. `1-4`) or `ALL`
        * **Required**: Yes
 * `CLEAR_DIGITAL_OUTPUT_FAULT`
  * **Description**: Removes any fault conditions from a digital output of the TekDAQC. Note that this only clears the software flags. If the physical fault persists, the flag will be raised again.
