@@ -10,47 +10,31 @@ The headers and data contain variable length data which should always be treated
 
 ## Header Definitions
 
-* Debug Message
-```
---------------------\n\r
-Debug Message\n\r
-\tMessage: %s\n\r
---------------------\n\r
-```
-
 * Analog Input Data
 ```
---------------------\n\r
-Analog Input\n\r
-\tName: %s\n\r
-\tPhysical Input: %i\n\r
-\tGain: %s\n\r
-\tRate: %s\n\r
-\tBuffer Status: %s\n\r
---------------------\n\r
-%l, %i\0x1F\n\r
+?A%i\n\r
+%l, %i\0x1E\n\r
 ```
 
 * Digital Input Data
 ```
---------------------\n\r
-Digital Input\n\r
-\tName: %s\n\r
-\tPhysical Input: %i\n\r
-\tTimestamp: %l\n\r
-\tLevel: %s\n\r
---------------------\n\r
+?D%i\n\r
+%l, %s\0x1E\n\r
 ```
 
 * Digital Output Data
 ```
 --------------------\n\r
 Digital Output\n\r
-\tName: %s\n\r
-\tPhysical Channel: %i\n\r
-\tTimestamp: %l\n\r
-\tState: %s\n\r
-\tStatus: %s\n\r
+\Value: %s\n\r
+--------------------\n\r
+```
+
+* Debug Message
+```
+--------------------\n\r
+Debug Message\n\r
+\tMessage: %s\n\r
 --------------------\n\r
 ```
 
