@@ -263,17 +263,7 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
 ## Digital Output Commands
 
 * `READ_DIGITAL_OUTPUT`
- * **Description**: Reads state of a digital output of the TekDAQC.
- * **Parameters**:
-    * `OUTPUT`
-      * **Description**: The physical digital output of the board to use. 
-       * **Type**: Integer
-       * **Required**: Yes
-    * `NUMBER`
-      * **Description**: The number of samples to take. 0 means continuous sampling.
-       * **Type**: Integer
-       * **Required**: No
-       * **Default**: 0
+ * **Description**: Reads the hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off).
 * `SET_DIGITAL_OUTPUT`
  * **Description**: Adds a new digital output to the TekDAQC.
  * **Parameters**:
