@@ -3,9 +3,7 @@ This command reference is for all boards of design revision C through E.
 ## Command Format
 The general form for commands follows:
 
-`COMMAND [--KEY1=VALUE1] [--KEY2=VALUE2] …`
-
-Where the contents of brackets ([ ]) are optional for some commands.
+`COMMAND --KEY1=VALUE1 --KEY2=VALUE2`…
 
 NOTE: All commands and parameters are sent as character arrays (not C-STRING as they are not null terminated). Boolean, integer etc refers to the logical meaning and not the literal data representation.
 
