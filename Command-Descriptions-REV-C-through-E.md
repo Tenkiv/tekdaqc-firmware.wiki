@@ -265,7 +265,7 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
 * `READ_DIGITAL_OUTPUT`
  * **Description**: Reads the hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off).
 * `SET_DIGITAL_OUTPUT`
- * **Description**: Adds a new digital output to the TekDAQC.
+ * **Description**: Sets the hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off).
  * **Parameters**:
     * `OUTPUT`
       * **Description**: The hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off). 
