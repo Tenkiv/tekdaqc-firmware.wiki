@@ -262,10 +262,6 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
 
 ## Digital Output Commands
 
-* `LIST_DIGITAL_OUTPUTS`
- * **Description**: Lists the digital outputs which are presently added to this board.
- * **Parameters**:
-   * None
 * `READ_DIGITAL_OUTPUT`
  * **Description**: Reads state of a digital output of the TekDAQC.
  * **Parameters**:
