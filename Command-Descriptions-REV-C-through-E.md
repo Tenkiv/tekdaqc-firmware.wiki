@@ -1,7 +1,7 @@
 This command reference is for all boards of design revision C through E.
 
 ## Command Format
-The general form for commands follows:
+The general form for commands is a Command keyword followed by a parameter(s) consisting of key-value pairs.
 
 `COMMAND --KEY1=VALUE1 --KEY2=VALUE2`…
 
