@@ -5,6 +5,10 @@ The general form for commands is a Command keyword followed by a parameter(s) co
 
 `COMMAND --KEY1=VALUE1 --KEY2=VALUE2`…
 
+For example
+
+`ADD_ANALOG_INPUT --INPUT=0 --RATE=10 --GAIN=2 --BUFFER=ON --NAME=null`
+
 NOTE: All commands and parameters are sent as character arrays (not C-STRING as they are not null terminated). Boolean, integer etc refers to the logical meaning and not the literal data representation.
 
 ## Calibration Commands
