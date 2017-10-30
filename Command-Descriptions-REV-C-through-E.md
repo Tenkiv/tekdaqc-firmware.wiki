@@ -275,6 +275,24 @@ NOTE: All commands and parameters are sent as character arrays (not C-STRING as 
       * **Description**: The hexadecimal string of the digital output's value(ie. 'FFFF' for all outputs on or '0000' for all outputs off). 
        * **Type**: String
        * **Required**: Yes
+* `SET_PWM_OUTPUT`
+ * **Description**: Sets the output specified by the hex string to pulse width modulate.
+ * **Parameters**:
+    * `OUTPUT`
+      * **Description**: The hexadecimal string of the digital output's value. 
+       * **Type**: String
+       * **Required**: Yes
+    * `DUTYCYCLE`
+      * **Description**: The percentage of the time the output is supposed to be active. 
+       * **Type**: Int
+       * **Required**: Yes
+* `SET_PWM_OUTPUT_TIMER`
+ * **Description**: Sets the pulse width modulated outputs time interval in microseconds.
+ * **Parameters**:
+    * `TIME`
+      * **Description**: The time interval between pulse width modulated switches. 
+       * **Type**: Int
+       * **Required**: Yes
 * `CLEAR_DIGITAL_OUTPUT_FAULT`
  * **Description**: Removes any fault conditions from a digital output of the TekDAQC. Note that this only clears the software flags. If the physical fault persists, the flag will be raised again.
  * **Parameters**:
